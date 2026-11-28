@@ -16,7 +16,7 @@
         "playwright": "1.65.1",
       },
       "peerDependencies": {
-        "markdown-it": ">=13.0.0",
+        "markdown-it": "15.0.3",
       },
     },
   },
