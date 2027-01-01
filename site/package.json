@@ -8,7 +8,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "markdown-it": "15.0.3"
+    "markdown-it": "15.1.0"
   },
   "devDependencies": {
     "@drgrice1/tikzjax": "1.0.0-beta24",
